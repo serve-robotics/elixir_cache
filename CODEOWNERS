@@ -1,6 +1,7 @@
-# Default owner for everything in this repository
-*                               @serve-robotics/security
+# Default owner
+*                                      @serve-robotics/delivery-platform
 
-.github/workflows/security*     @serve-robotics/security
-CODEOWNERS                      @serve-robotics/security
-SEC-SCS                         @serve-robotics/security
+# Security baseline
+.github/workflows/security*            @serve-robotics/security
+CODEOWNERS                             @serve-robotics/security
+SEC-*                                  @serve-robotics/security

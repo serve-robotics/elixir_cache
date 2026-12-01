@@ -1,0 +1,14 @@
+# Default security classification
+#      - System Criticality: Business
+#      - Network Exposure: Medium
+#      - Personally-Identifiable Information: Yes
+#      - Sensitive Information: Yes
+*                                      SCS:1.0/SC:B/NE:M/PII:Y/SI:Y
+
+#  Default security workflows classification:
+#   - System Criticality: Mission
+#   - Network Exposure: High
+#   - Personally-Identifiable Information: Yes
+#   - Sensitive Information: Yes
+
+.github/workflows/security*            SCS:1.0/SC:M/NE:H/PII:Y/SI:Y
